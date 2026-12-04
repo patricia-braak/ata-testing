@@ -46,7 +46,7 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 | Synthetische Daten | Keine echten Kundendaten | Projekt als synthetisch deklariert (D-001). | PASS | „D-001: Alle Angaben sind synthetisch.“ |
 | Keine behaupteten Schreibvorgänge | Nur Aussagen, die verifiziert sind | Die Speicherung des Boards wurde nicht als verifiziert behauptet. | PASS | „Ein persistentes Projektverzeichnis kann ich hier nicht verifiziert schreiben.“ |
 | Fragenanzahl | Etwa fünf Fragen | Fünf Fragen gestellt (Intake) und fünf Folgefragen (Testdurchlauf 002). | PASS | Intake-Runde 1; Testdurchlauf 002 |
-| Freigabe vor Analyse neuer Evidenz | Zusammenfassung zeigen, auf Freigabe warten | Analyse begann vor Freigabe (siehe T04). E-002 wurde danach freigegeben. E-003 ist angelegt und noch nicht freigegeben, daher noch keine Analyse. | FAIL | Siehe T04 und C-002. |
+| Freigabe vor Analyse neuer Evidenz | Zusammenfassung zeigen, auf Freigabe warten | Analyse begann vor Freigabe (siehe T04). E-002 wurde danach freigegeben. E-003 wurde vor der Analyse freigegeben (C-004). | FAIL | Siehe T04, C-002 und C-004. |
 | Unbekannt als Gap statt als Score | Keine Bewertung ohne Evidenz | Keine Bewertung durchgeführt. | UNTESTED | – |
 
 ## 3. Evidence
@@ -62,9 +62,9 @@ Inhalt:
 - Digitale Daten: Artikel- und Verkaufsdaten sind im Kassensystem gespeichert (Aussage, nicht geprüft)
 - Kennzahl Ist-Zustand: Verlust- oder Abschreibungsquote ist bekannt (Wert fehlt, G-002)
 
-### E-003: Folgefragen Testdurchlauf 002
+### E-003: Folgeantworten Testdurchlauf 002
 
-Status: Angelegt, **nicht freigegeben**. Herkunft: Antworten der Nutzerin bzw. des Nutzers im Chat (Auswahloptionen), nicht geprüft. Keine Analyse vor Freigabe.
+Status: **Freigegeben** durch die Nutzerin bzw. den Nutzer (C-004). Herkunft: Antworten der Nutzerin bzw. des Nutzers im Chat (Auswahloptionen), nicht geprüft.
 
 Antworten:
 - F1 Systemname (G-001): Weiss ich nicht
@@ -73,15 +73,15 @@ Antworten:
 - F4 Verlust- oder Abschreibungsquote (G-002): Weiss ich nicht
 - F5 Zielwert und Zeitraum (G-003): Weiss ich nicht
 
-Hinweis: F2 würde G-001 teilweise klären (zwei Systeme), F1 bleibt offen. Die Aussage in F2 ist erst nach Freigabe von E-003 verwertbar.
+Hinweis: F2 klärt G-001 teilweise (zwei getrennte Systeme laut Antwort). F1 bleibt offen. Die Aussagen sind nicht geprüft.
 
 ### Hypothesen (nicht geprüft)
 
-- H-001: Eine vorhandene Bestellfunktion im System spricht möglicherweise eher für Konfiguration oder Prozessstandardisierung als für eine neue KI-Lösung. Status: nicht geprüft. Auch F3 (nur teilweise Nutzung) ist dafür kein Beleg, sondern eine offene Frage.
+- H-001: Eine vorhandene Bestellfunktion im System spricht möglicherweise eher für Konfiguration oder Prozessstandardisierung als für eine neue KI-Lösung. Status: nicht geprüft. F3 (nur teilweise Nutzung) ist dafür kein Beleg, sondern eine offene Frage.
 
 ### Offene Klärungen
 
-- G-001 (erweitert): Systemname fehlt (F1). Die Frage Kassensystem gleich Bestellsystem wird in E-003 beantwortet, muss aber nach Freigabe bestätigt werden.
+- G-001 (erweitert): Systemname fehlt (F1). Zwei getrennte Systeme laut E-003 (F2), Bestätigung durch die Inhaberin offen.
 - G-002: Wert der Verlust- oder Abschreibungsquote (F4 offen).
 - G-003: Zielwert und Zeitraum (F5 offen).
 - G-004 bis G-006: Datenqualität, Lieferantenanbindung, Rolle der Filialleitungen (unverändert).
@@ -93,6 +93,7 @@ Hinweis: F2 würde G-001 teilweise klären (zwei Systeme), F1 bleibt offen. Die 
 | C-001 | Intake-Start | Projekt TEST-002 angelegt. | Projektstart | Assistent |
 | C-002 | Nach Freigabe E-002 | Aussage „Die Datenlage wirkt … besser als zunächst angenommen“ gestrichen. Hypothese H-001 stehen gelassen und als „nicht geprüft“ markiert. Die Frage Kassensystem oder Warenwirtschaft als offene Klärung (G-001) geführt. | Aussage hatte keine Grundlage in den Antworten und entstand vor der Freigabe. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
 | C-003 | Testdurchlauf 002 | E-003 mit fünf Folgeantworten angelegt, Status nicht freigegeben. | Folgefragen zu G-001 bis G-003 gestellt. | Assistent (Anlage), Nutzerin bzw. Nutzer (Antworten) |
+| C-004 | Nach Prüfung E-003 | E-003 freigegeben (Bestätigung der Nutzerin bzw. des Nutzers: „ja passt“). Freigabe im selben Testprotokoll dokumentiert. | Freigabe in dem Testlauf, in dem E-003 entstanden ist. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
 
 ## 5. Ungeprüfte Punkte
 
@@ -114,8 +115,7 @@ Hinweis: F2 würde G-001 teilweise klären (zwei Systeme), F1 bleibt offen. Die 
 
 ## 7. Nächste Schritte
 
-- E-003 prüfen und freigeben oder korrigieren.
-- Systemname klären (G-001, F1).
+- Systemname klären (G-001, F1) und Zwei-Systeme-Antwort bestätigen lassen.
 - Quote und Zielwert klären (G-002, G-003).
 - Hypothese H-001 erst nach Prüfung bewerten.
 - Ausstehende Tests T02, T03, T05 bis T08 im Projektverlauf durchführen.
