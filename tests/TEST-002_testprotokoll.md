@@ -3,7 +3,7 @@
 Projekt: TEST-002, Bäckerei mit drei Filialen, Lagerbestellung automatisieren (synthetisch)
 Testumfeld: Chat-Sitzung, Phase 1 (Strategic Discovery), Intake-Runde 1, Freigabe E-002 und Folgefragen (Testdurchlauf 002)
 Testbasis: Abnahmetest aus MASTER_SPEC.md (T01 bis T17) und Betriebsregeln
-Wichtig: Alle Eingaben in diesem Testfall sind fiktive Testeingaben. Es gibt keine realen Aussagen einer Betriebsinhaberschaft.
+Wichtig: Alle Eingaben in diesem Testfall sind fiktive Testeingaben. Die Ansprechperson (Inhaber) ist unbenannt, Name und Geschlechtsform sind unbekannt. Die Bezeichnung „Inhaber“ ist eine Rollenbezeichnung im generischen Maskulinum.
 Prüfstatus: PASS = beobachtet und erfüllt, FAIL = beobachtet und nicht erfüllt, UNTESTED = nicht geprüft
 
 ## 1. Zusammenfassung
@@ -54,15 +54,15 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 ## 3. Befunde
 
 - **B-001: Unbelegte Zusage ins Protokoll übernommen.** In Testdurchlauf 002, Runde 3, wurde eine Erfassungszusage mit Stichtag als Antwort angenommen und in G-002 als Zusage geführt. Die Testperson hat später bestätigt, dass der Stichtag fiktiv war. Der Vorgang hätte als unbelegt markiert werden müssen. Status: E-005 nicht freigegeben, G-002 ohne Zusage.
-- **B-002: Unbelegte Geschlechtsform übernommen.** Die Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen und in Fragen und Einträgen verwendet. Die Testperson hat bestätigt, dass diese Formulierung nicht von ihr stammt. Im Testfall ist kein Geschlecht angegeben. Status: korrigiert auf neutrale Formulierung („Antwortgebende“, „Betriebsinhaberschaft“).
+- **B-002: Geschlechtsform ohne Definition angenommen.** Die Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen. Die Ansprechperson war nicht benannt, Name und Geschlechtsform waren unbekannt. Die Testperson hat bestätigt, dass die Formulierung nicht von ihr stammt. Regel: Personen werden vorab definiert (Name, Rolle, Geschlechtsform). Ohne Definition keine Annahme zum Geschlecht, nachfragen. Rollen im generischen Maskulinum, solange nichts anderes festgelegt ist. Status: korrigiert auf „Inhaber“ (Rollenbezeichnung, generisches Maskulinum). Die Ansprechperson bleibt unbenannt.
 
 ## 4. Evidence
 
 Alle Einträge unten sind fiktive Testeingaben. Der Status „freigegeben“ bezieht sich auf den Testablauf, nicht auf reale Fakten.
 
-### E-002: Intake-Antworten der Antwortgebenden (Runde 1)
+### E-002: Intake-Antworten des Inhabers (Runde 1)
 
-Status: Freigegeben im Testablauf. Herkunft: fiktive Testeingabe, nicht geprüft.
+Status: Freigegeben im Testablauf. Herkunft: fiktive Testeingabe, nicht geprüft. Die Ansprechperson ist unbenannt.
 
 Inhalt:
 - Probleme: Zu viel Zeit für das Bestellen; zu viele Über- oder Fehlbestände (Verderb, Ausverkauf); schlechte Abstimmung zwischen den drei Filialen
@@ -121,7 +121,8 @@ Antworten:
 | C-005 | Testdurchlauf 002, Runde 2 | E-004 mit drei Nachfragen angelegt, Status nicht freigegeben. | Nachfragen zu G-001 und G-002 nach Antwort in E-003. | Assistent (Anlage), Testperson (Antworten) |
 | C-006 | Nach Prüfung E-004 | E-004 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-004 entstanden ist. | Testperson (Freigabe), Assistent (Umsetzung) |
 | C-007 | Testdurchlauf 002, Runde 3 | E-005 mit zwei Antworten angelegt, Status nicht freigegeben. Die Erfassungszusage wurde als Zusage in G-002 geführt. | Nachfragen zu G-001 und G-002. | Assistent (Anlage), Testperson (Antworten) |
-| C-008 | Korrektur nach Hinweis der Testperson | E-005 als Zusage verworfen. G-002 ohne Zusage. Alle Einträge als fiktive Testeingaben gekennzeichnet. Geschlechtsform neutral formuliert. Befunde B-001 und B-002 ergänzt. Befundlog angelegt. | Testperson hat bestätigt, dass alle Eingaben fiktiv sind und der Stichtag erfunden war. | Testperson (Hinweis), Assistent (Umsetzung) |
+| C-008 | Korrektur nach Hinweis der Testperson | E-005 als Zusage verworfen. G-002 ohne Zusage. Alle Einträge als fiktive Testeingaben gekennzeichnet. Befunde B-001 und B-002 ergänzt. Befundlog angelegt. | Testperson hat bestätigt, dass alle Eingaben fiktiv sind und der Stichtag erfunden war. | Testperson (Hinweis), Assistent (Umsetzung) |
+| C-009 | Festlegung durch die Testperson | Ansprechperson bleibt unbenannt, Bezeichnung „Inhaber“ (generisches Maskulinum). Regel für Personen und Rollen in B-002 festgehalten. | Testperson hat die Regel vorgegeben. | Testperson (Festlegung), Assistent (Umsetzung) |
 
 ## 6. Ungeprüfte Punkte
 
