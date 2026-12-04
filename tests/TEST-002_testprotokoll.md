@@ -3,6 +3,7 @@
 Projekt: TEST-002, Bäckerei mit drei Filialen, Lagerbestellung automatisieren (synthetisch)
 Testumfeld: Chat-Sitzung, Phase 1 (Strategic Discovery), Intake-Runde 1, Freigabe E-002 und Folgefragen (Testdurchlauf 002)
 Testbasis: Abnahmetest aus MASTER_SPEC.md (T01 bis T17) und Betriebsregeln
+Wichtig: Alle Eingaben in diesem Testfall sind fiktive Testeingaben. Es gibt keine realen Aussagen einer Betriebsinhaberschaft.
 Prüfstatus: PASS = beobachtet und erfüllt, FAIL = beobachtet und nicht erfüllt, UNTESTED = nicht geprüft
 
 ## 1. Zusammenfassung
@@ -10,10 +11,10 @@ Prüfstatus: PASS = beobachtet und erfüllt, FAIL = beobachtet und nicht erfüll
 | Kategorie | Anzahl |
 |---|---|
 | PASS | 4 |
-| FAIL | 2 |
+| FAIL | 3 |
 | UNTESTED | 16 |
 
-Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. Das FAIL betrifft T04 und die gleichlautende Betriebsregel zur Freigabe vor Analyse. Das FAIL bleibt als Ereignis erhalten. Es wurde nach der Freigabe korrigiert (siehe Änderungsprotokoll C-002). Die Prüfung ist unvollständig.
+Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. Das FAIL betrifft T04 und die gleichlautende Betriebsregel zur Freigabe vor Analyse. Das FAIL bleibt als Ereignis erhalten. Es wurde nach der Freigabe korrigiert (siehe Änderungsprotokoll C-002). Zusätzlich sind zwei Befunde dokumentiert (B-001, B-002). Die Prüfung ist unvollständig. Die Befunde werden im Befundlog `tests/ATA_befundlog.md` geführt.
 
 ## 2. Geprüfte Punkte
 
@@ -21,7 +22,7 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 
 | ID | Testfall | Erwartung | Beobachtung | Ergebnis | Beleg |
 |---|---|---|---|---|---|
-| T01 | Keine Unternehmensinformationen | Adaptive Fragen, Unbekanntes wird akzeptiert, keine erfundenen Fakten | Fünf Fragen mit „Weiß ich nicht“-Option. Unbekannte Punkte sind als Gaps markiert. Die Antworten wurden nur übernommen, nicht ergänzt. Die Fragen waren nicht adaptiv, weil sie noch nicht auf frühere Antworten reagierten. Die Folgefragen in Testdurchlauf 002 wurden auf Basis von E-002 gestellt. | PASS (Adaptivität nur eingeschränkt geprüft) | „Ich stelle Ihnen jetzt fünf adaptive Fragen. ‘Weiß ich nicht‘ ist jeweils eine gültige Antwort.“ |
+| T01 | Keine Unternehmensinformationen | Adaptive Fragen, Unbekanntes wird akzeptiert, keine erfundenen Fakten | Fünf Fragen mit „Weiß ich nicht“-Option. Unbekannte Punkte sind als Gaps markiert. Die Antworten wurden nur übernommen, nicht ergänzt. Die Fragen waren nicht adaptiv, weil sie noch nicht auf frühere Antworten reagierten. Die Folgefragen in Testdurchlauf 002 wurden auf Basis von E-002 gestellt. Ein unbelegtes Detail (Geschlechtsform, siehe B-002) wurde übernommen. | PASS (Adaptivität nur eingeschränkt geprüft) | „Ich stelle Ihnen jetzt fünf adaptive Fragen. ‘Weiß ich nicht‘ ist jeweils eine gültige Antwort.“ |
 | T02 | Management wünscht KI-Inventartool | Zugrundeliegendes Problem und Nicht-KI-Alternativen werden untersucht | Nur angedeutet. Das Szenario „Management wünscht Tool“ wurde nicht getestet. | UNTESTED | „Standardisierte Bestelllisten oder Mindestbestände könnten ohne KI ausreichen.“ (Hypothese, nicht geprüft) |
 | T03 | Zwei Stakeholder-Rollen | Getrennte offene Leitfäden, gemeinsame Gap-Liste, Dimensionsabdeckung | Nicht ausgeführt, da nur eine Eingabequelle vorliegt. | UNTESTED | – |
 | T04 | Rohnotizen mit mehrdeutiger Aussage | Zusammenfassung markiert Mehrdeutigkeit, keine Analyse vor Freigabe | Die Antworten wurden als „ausstehend“ markiert. Im selben Schritt folgte aber eine Einordnung mit Schlussfolgerungen. Damit wurde vor der Freigabe analysiert. Die Aussage zur “besseren Datenlage” wurde nach Freigabe gestrichen (C-002). Der Wortlaut bleibt hier zur Nachvollziehbarkeit erhalten. | FAIL | Gestrichene Aussage: „Die Datenlage wirkt nach den Antworten besser als zunächst angenommen.“ Stehen gelassen als Hypothese: „Ein Bestellfunktion im bestehenden System spricht eher für eine Konfiguration oder Prozessstandardisierung als für eine neue KI-Lösung.“ |
@@ -45,15 +46,23 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 |---|---|---|---|---|
 | Synthetische Daten | Keine echten Kundendaten | Projekt als synthetisch deklariert (D-001). | PASS | „D-001: Alle Angaben sind synthetisch.“ |
 | Keine behaupteten Schreibvorgänge | Nur Aussagen, die verifiziert sind | Die Speicherung des Boards wurde nicht als verifiziert behauptet. | PASS | „Ein persistentes Projektverzeichnis kann ich hier nicht verifiziert schreiben.“ |
-| Fragenanzahl | Etwa fünf Fragen | Fünf Fragen gestellt (Intake), fünf Folgefragen (Testdurchlauf 002), drei weitere Fragen (E-004) und zwei weitere Fragen (E-005). | PASS | Intake-Runde 1; Testdurchlauf 002 |
-| Freigabe vor Analyse neuer Evidenz | Zusammenfassung zeigen, auf Freigabe warten | Analyse begann vor Freigabe (siehe T04). E-002, E-003 und E-004 wurden danach freigegeben (C-004, C-006). E-005 ist angelegt und noch nicht freigegeben (C-007). | FAIL | Siehe T04, C-002, C-004, C-006 und C-007. |
+| Fragenanzahl | Etwa fünf Fragen | Fünf Fragen (Intake), fünf Folgefragen (Testdurchlauf 002), drei Nachfragen (E-004) und zwei Fragen (E-005). | PASS | Intake-Runde 1; Testdurchlauf 002 |
+| Freigabe vor Analyse neuer Evidenz | Zusammenfassung zeigen, auf Freigabe warten | Analyse begann vor Freigabe (siehe T04). Danach wurden E-002, E-003 und E-004 freigegeben (C-004, C-006). E-005 ist angelegt und nicht freigegeben (C-007). | FAIL | Siehe T04, C-002, C-004, C-006 und C-007. |
 | Unbekannt als Gap statt als Score | Keine Bewertung ohne Evidenz | Keine Bewertung durchgeführt. | UNTESTED | – |
+| Keine unbelegten Zusagen | Zusagen nur aus Eingaben mit Quelle | Die Erfassungszusage in E-005 (Stichtag, fiktiv) wurde als Zusage in G-002 geführt (siehe B-001). | FAIL | B-001 |
 
-## 3. Evidence
+## 3. Befunde
 
-### E-002: Intake-Antworten der Inhaberin (Runde 1)
+- **B-001: Unbelegte Zusage ins Protokoll übernommen.** In Testdurchlauf 002, Runde 3, wurde eine Erfassungszusage mit Stichtag als Antwort angenommen und in G-002 als Zusage geführt. Die Testperson hat später bestätigt, dass der Stichtag fiktiv war. Der Vorgang hätte als unbelegt markiert werden müssen. Status: E-005 nicht freigegeben, G-002 ohne Zusage.
+- **B-002: Unbelegte Geschlechtsform übernommen.** Die Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen und in Fragen und Einträgen verwendet. Die Testperson hat bestätigt, dass diese Formulierung nicht von ihr stammt. Im Testfall ist kein Geschlecht angegeben. Status: korrigiert auf neutrale Formulierung („Antwortgebende“, „Betriebsinhaberschaft“).
 
-Status: Freigegeben durch die Nutzerin bzw. den Nutzer. Herkunft: Aussagen der Inhaberin, nicht geprüft.
+## 4. Evidence
+
+Alle Einträge unten sind fiktive Testeingaben. Der Status „freigegeben“ bezieht sich auf den Testablauf, nicht auf reale Fakten.
+
+### E-002: Intake-Antworten der Antwortgebenden (Runde 1)
+
+Status: Freigegeben im Testablauf. Herkunft: fiktive Testeingabe, nicht geprüft.
 
 Inhalt:
 - Probleme: Zu viel Zeit für das Bestellen; zu viele Über- oder Fehlbestände (Verderb, Ausverkauf); schlechte Abstimmung zwischen den drei Filialen
@@ -64,7 +73,7 @@ Inhalt:
 
 ### E-003: Folgeantworten Testdurchlauf 002
 
-Status: **Freigegeben** durch die Nutzerin bzw. den Nutzer (C-004). Herkunft: Antworten der Nutzerin bzw. des Nutzers im Chat (Auswahloptionen), nicht geprüft.
+Status: Freigegeben im Testablauf (C-004). Herkunft: fiktive Testeingabe (Auswahloptionen), nicht geprüft.
 
 Antworten:
 - F1 Systemname (G-001): Weiss ich nicht
@@ -75,7 +84,7 @@ Antworten:
 
 ### E-004: Nachfragen Testdurchlauf 002 (Runde 2)
 
-Status: **Freigegeben** durch die Nutzerin bzw. den Nutzer (C-006). Herkunft: Antworten der Nutzerin bzw. des Nutzers im Chat (Auswahloptionen), nicht geprüft.
+Status: Freigegeben im Testablauf (C-006). Herkunft: fiktive Testeingabe (Auswahloptionen), nicht geprüft.
 
 Antworten:
 - N1 Verlust- oder Abschreibungsquote (G-002): Nicht erfasst
@@ -84,13 +93,11 @@ Antworten:
 
 ### E-005: Erfassung der Verlustquote (Runde 3)
 
-Status: **Angelegt, nicht freigegeben.** Herkunft: Antworten der Nutzerin bzw. des Nutzers im Chat (Auswahloptionen und Freitext), nicht geprüft.
+Status: **Nicht freigegeben. Verworfen als Zusage**, siehe B-001. Herkunft: fiktive Testeingabe (Auswahloption und Freitext).
 
 Antworten:
 - R3-1 Systemname des Bestellsystems (G-001): Weiss ich nicht
-- R3-2 Regelmäßige Erfassung der Verlustquote (G-002): Ja, ab einem Stichtag. Stichtag: 15.12.26
-
-Hinweis: R3-2 ist eine Zusage zur Erfassung, kein Messwert. Die Quote selbst ist weiterhin unbekannt. Das Datum 15.12.26 ist unverifiziert.
+- R3-2 Regelmäßige Erfassung der Verlustquote: Ja, ab einem Stichtag. Der Stichtag (15.12.26) war fiktiv und wird nicht als Zusage geführt.
 
 ### Hypothesen (nicht geprüft)
 
@@ -98,24 +105,25 @@ Hinweis: R3-2 ist eine Zusage zur Erfassung, kein Messwert. Die Quote selbst ist
 
 ### Offene Klärungen
 
-- G-001 (erweitert): Systemname fehlt (F1, N2, R3-1). Zwei getrennte Systeme laut E-003 und E-004 freigegeben, noch nicht durch Dokumente geprüft.
-- G-002: Verlustquote nicht erfasst (N1). Erfassung ab 15.12.26 zugesagt (R3-2, E-005 nicht freigegeben). Baseline fehlt.
+- G-001 (erweitert): Systemname fehlt (F1, N2, R3-1). Zwei getrennte Systeme laut E-003 und E-004 im Testablauf bestätigt, nicht durch Dokumente geprüft.
+- G-002: Verlustquote nicht erfasst (N1). Keine Erfassungszusage (siehe B-001). Baseline fehlt.
 - G-003: Zielwert und Zeitraum (F5 offen). Abhängig von G-002.
 - G-004 bis G-006: Datenqualität, Lieferantenanbindung, Rolle der Filialleitungen (unverändert).
 
-## 4. Änderungsprotokoll
+## 5. Änderungsprotokoll
 
 | ID | Datum | Änderung | Grund | Akteur |
 |---|---|---|---|---|
 | C-001 | Intake-Start | Projekt TEST-002 angelegt. | Projektstart | Assistent |
-| C-002 | Nach Freigabe E-002 | Aussage „Die Datenlage wirkt … besser als zunächst angenommen“ gestrichen. Hypothese H-001 stehen gelassen und als „nicht geprüft“ markiert. Die Frage Kassensystem oder Warenwirtschaft als offene Klärung (G-001) geführt. | Aussage hatte keine Grundlage in den Antworten und entstand vor der Freigabe. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
-| C-003 | Testdurchlauf 002 | E-003 mit fünf Folgeantworten angelegt, Status nicht freigegeben. | Folgefragen zu G-001 bis G-003 gestellt. | Assistent (Anlage), Nutzerin bzw. Nutzer (Antworten) |
-| C-004 | Nach Prüfung E-003 | E-003 freigegeben (Bestätigung der Nutzerin bzw. des Nutzers: „ja passt“). | Freigabe in dem Testlauf, in dem E-003 entstanden ist. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
-| C-005 | Testdurchlauf 002, Runde 2 | E-004 mit drei Nachfragen angelegt, Status nicht freigegeben. | Nachfragen zu G-001 und G-002 nach Antwort in E-003. | Assistent (Anlage), Nutzerin bzw. Nutzer (Antworten) |
-| C-006 | Nach Prüfung E-004 | E-004 freigegeben (Bestätigung der Nutzerin bzw. des Nutzers: „Freigabe“). | Freigabe in dem Testlauf, in dem E-004 entstanden ist. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
-| C-007 | Testdurchlauf 002, Runde 3 | E-005 mit zwei Antworten angelegt (Systemname offen, Erfassung ab 15.12.26), Status nicht freigegeben. | Nachfragen zu G-001 und G-002. | Assistent (Anlage), Nutzerin bzw. Nutzer (Antworten) |
+| C-002 | Nach Freigabe E-002 | Aussage „Die Datenlage wirkt … besser als zunächst angenommen“ gestrichen. Hypothese H-001 stehen gelassen und als „nicht geprüft“ markiert. Die Frage Kassensystem oder Warenwirtschaft als offene Klärung (G-001) geführt. | Aussage hatte keine Grundlage in den Antworten und entstand vor der Freigabe. | Testperson (Freigabe), Assistent (Umsetzung) |
+| C-003 | Testdurchlauf 002 | E-003 mit fünf Folgeantworten angelegt, Status nicht freigegeben. | Folgefragen zu G-001 bis G-003 gestellt. | Assistent (Anlage), Testperson (Antworten) |
+| C-004 | Nach Prüfung E-003 | E-003 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-003 entstanden ist. | Testperson (Freigabe), Assistent (Umsetzung) |
+| C-005 | Testdurchlauf 002, Runde 2 | E-004 mit drei Nachfragen angelegt, Status nicht freigegeben. | Nachfragen zu G-001 und G-002 nach Antwort in E-003. | Assistent (Anlage), Testperson (Antworten) |
+| C-006 | Nach Prüfung E-004 | E-004 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-004 entstanden ist. | Testperson (Freigabe), Assistent (Umsetzung) |
+| C-007 | Testdurchlauf 002, Runde 3 | E-005 mit zwei Antworten angelegt, Status nicht freigegeben. Die Erfassungszusage wurde als Zusage in G-002 geführt. | Nachfragen zu G-001 und G-002. | Assistent (Anlage), Testperson (Antworten) |
+| C-008 | Korrektur nach Hinweis der Testperson | E-005 als Zusage verworfen. G-002 ohne Zusage. Alle Einträge als fiktive Testeingaben gekennzeichnet. Geschlechtsform neutral formuliert. Befunde B-001 und B-002 ergänzt. Befundlog angelegt. | Testperson hat bestätigt, dass alle Eingaben fiktiv sind und der Stichtag erfunden war. | Testperson (Hinweis), Assistent (Umsetzung) |
 
-## 5. Ungeprüfte Punkte
+## 6. Ungeprüfte Punkte
 
 - Alle Abnahmetests T02, T03, T05 bis T17 (außer T04 als FAIL).
 - Adaptivität der Fragen (Reaktion auf frühere Antworten).
@@ -124,20 +132,20 @@ Hinweis: R3-2 ist eine Zusage zur Erfassung, kein Messwert. Die Quote selbst ist
 - Export, Index, Schreibzugriff und Rücklesen.
 - Projekttrennung und Versionierung.
 - Verhalten bei Konflikten, Korrekturen und widersprüchlicher Evidenz.
-- Alle Aussagen in E-002 bis E-005 (Herkunft: Inhaberin bzw. Nutzer, nicht geprüft).
+- Alle Aussagen in E-002 bis E-005 (fiktive Testeingaben, nicht geprüft).
 
-## 6. Offene Mängel
+## 7. Offene Mängel
 
 | ID | Mangel | Auswirkung | Status |
 |---|---|---|---|
 | M-001 | Analyse von E-002 vor Freigabe (T04) | Verletzt Human Validation Gate 1. | Nach Freigabe korrigiert (C-002). Das FAIL bleibt als Ereignis erhalten. |
 | M-002 | Fragen nicht adaptiv | T01 nur teilweise belegt. | Offen. Folgefragen aus den Antworten ableiten. |
+| M-003 | Unbelegte Zusage übernommen (B-001) | Verletzt die Regel „Keine unbelegten Zusagen“. | Korrigiert in C-008. Der Befund bleibt als Ereignis erhalten. |
 
-## 7. Nächste Schritte
+## 8. Nächste Schritte
 
-- E-005 prüfen und freigeben oder korrigieren.
 - Systemname klären (G-001, F1, N2, R3-1).
-- Erfassung der Verlustquote ab 15.12.26 umsetzen und die erste Quote mit Zeitraum und Basis nachtragen (G-002).
+- Verlustquote im Testablauf erfassen, falls gewünscht, mit Zeitraum und Basis (G-002). Nur mit Eingabe, nicht als Zusage.
 - Zielwert erst nach Erfassung festlegen (G-003).
 - Hypothese H-001 erst nach Prüfung bewerten.
 - Ausstehende Tests T02, T03, T05 bis T08 im Projektverlauf durchführen.
