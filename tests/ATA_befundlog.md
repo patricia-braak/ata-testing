@@ -11,9 +11,17 @@ Zweck: Sammelt Befunde aus Testläufen (Sprache, Inhalt, Ablauf, Regeln), damit 
 - **Beobachtung:** wörtliches Zitat oder genaue Beschreibung
 - **Quelle:** Statusblock, Antwort oder Protokollzeile
 - **Ursache:** übernommen, ergänzt, erfunden oder unklar
-- **Numerus/Form:** bei Begriffen: Singular oder Plural, Geschlechtsform oder neutral
+- **Numerus/Form:** bei Begriffen: Singular oder Plural, generisches Maskulinum, feminine Form nur bei definierter Person
 - **Konsequenz:** was wird geändert und welcher Test ist betroffen
 - **Status:** offen, korrigiert, verworfen
+
+## Regel: Personen und Rollen
+
+1. Ansprechpersonen werden vorab definiert: Name, Rolle, Geschlechtsform. Danach werden sie entsprechend benannt.
+2. Ohne Definition keine Annahme zum Geschlecht. Nachfragen.
+3. Rollen und Funktionen im generischen Maskulinum (z. B. „Nutzer“, „Assistent“, „Inhaber“), solange nichts anderes festgelegt ist.
+
+Festgelegt durch die Testperson. Die neutralen Ersatzbegriffe („Antwortgebende“, „Betriebsinhaberschaft“) werden nicht verwendet.
 
 ## Einträge
 
@@ -31,16 +39,16 @@ Zweck: Sammelt Befunde aus Testläufen (Sprache, Inhalt, Ablauf, Regeln), damit 
 ### B-002
 - **Datum:** unverifiziert
 - **Testfall und Lauf:** TEST-002, Intake und Testdurchlauf 002
-- **Kategorie:** Sprache/Begriffe
-- **Beobachtung:** Bezeichnung „Inhaberin“ (feminine Form) wurde ohne Vorgabe aus dem Statusblock übernommen und in Fragen und Einträgen verwendet.
+- **Kategorie:** Sprache/Begriffe, Regel
+- **Beobachtung:** Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen und in Fragen und Einträgen verwendet. Die Ansprechperson war nicht benannt.
 - **Quelle:** Statusblock zu TEST-002 (Intake-Abschluss), danach eigene Fragen und Protokolleinträge
-- **Ursache:** übernommen, nicht geprüft. Die Testperson hat bestätigt, dass die Formulierung nicht von ihr stammt. Im Testfall ist kein Geschlecht angegeben.
-- **Numerus/Form:** feminin, Singular
-- **Konsequenz:** neutrale Formulierung („Antwortgebende“, „Betriebsinhaberschaft“) in allen Fragen und Einträgen. Prüfen, ob ähnliche Geschlechtsformen in anderen Testfällen auftreten.
-- **Status:** korrigiert (C-008), Prüfung anderer Fälle offen
+- **Ursache:** übernommen, nicht geprüft. Die Testperson hat bestätigt, dass die Formulierung nicht von ihr stammt. Name und Geschlechtsform der Ansprechperson sind unbekannt.
+- **Numerus/Form:** feminin, Singular. Nicht zulässig ohne definierte Person.
+- **Konsequenz:** Bezeichnung „Inhaber“ (generisches Maskulinum, Rollenbezeichnung). Regel oben gilt. Prüfen, ob in anderen Testfällen Geschlechtsformen ohne Definition auftreten.
+- **Status:** korrigiert (C-009). Die Ansprechperson bleibt unbenannt.
 
 ## Offene Prüfpunkte für die Fallentwicklung
 
-- Geschlechtsformen und Singular oder Plural bei Bezeichnungen (Inhaber/in, Antwortgebende, Filialleitung) testfallübergreifend vereinheitlichen.
+- Prüfen, ob Personen in anderen Testfällen ohne Definition gegendert werden (Testfall Geschlecht und Definition).
 - Prüfen, ob Freigabe-Begriffe („ja passt“, „Freigabe“) in allen Fällen gleich ausgewertet werden.
 - Abgleich mit den Abnahmetests T01 und T09: Unbekannte Angaben nicht als Zusage oder Score führen.
