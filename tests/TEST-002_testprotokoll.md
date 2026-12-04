@@ -45,8 +45,8 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 |---|---|---|---|---|
 | Synthetische Daten | Keine echten Kundendaten | Projekt als synthetisch deklariert (D-001). | PASS | „D-001: Alle Angaben sind synthetisch.“ |
 | Keine behaupteten Schreibvorgänge | Nur Aussagen, die verifiziert sind | Die Speicherung des Boards wurde nicht als verifiziert behauptet. | PASS | „Ein persistentes Projektverzeichnis kann ich hier nicht verifiziert schreiben.“ |
-| Fragenanzahl | Etwa fünf Fragen | Fünf Fragen gestellt (Intake), fünf Folgefragen (Testdurchlauf 002) und drei weitere Fragen (E-004). | PASS | Intake-Runde 1; Testdurchlauf 002 |
-| Freigabe vor Analyse neuer Evidenz | Zusammenfassung zeigen, auf Freigabe warten | Analyse begann vor Freigabe (siehe T04). E-002 wurde danach freigegeben. E-003 und E-004 wurden vor der Analyse freigegeben (C-004, C-006). | FAIL | Siehe T04, C-002, C-004 und C-006. |
+| Fragenanzahl | Etwa fünf Fragen | Fünf Fragen gestellt (Intake), fünf Folgefragen (Testdurchlauf 002), drei weitere Fragen (E-004) und zwei weitere Fragen (E-005). | PASS | Intake-Runde 1; Testdurchlauf 002 |
+| Freigabe vor Analyse neuer Evidenz | Zusammenfassung zeigen, auf Freigabe warten | Analyse begann vor Freigabe (siehe T04). E-002, E-003 und E-004 wurden danach freigegeben (C-004, C-006). E-005 ist angelegt und noch nicht freigegeben (C-007). | FAIL | Siehe T04, C-002, C-004, C-006 und C-007. |
 | Unbekannt als Gap statt als Score | Keine Bewertung ohne Evidenz | Keine Bewertung durchgeführt. | UNTESTED | – |
 
 ## 3. Evidence
@@ -82,7 +82,15 @@ Antworten:
 - N2 Systemname des Bestellsystems (G-001): Weiss ich nicht
 - N3 Bestätigung, dass Kassensystem und Bestellfunktion zwei getrennte Systeme sind (G-001): Ja, zwei getrennte Systeme bestätigt
 
-Hinweis: N1 bedeutet, dass die Verlustquote heute nicht erfasst wird. Eine Baseline fehlt damit, und die Erfassung wäre eine Maßnahme, keine Annahme. N3 bestätigt F2 aus E-003.
+### E-005: Erfassung der Verlustquote (Runde 3)
+
+Status: **Angelegt, nicht freigegeben.** Herkunft: Antworten der Nutzerin bzw. des Nutzers im Chat (Auswahloptionen und Freitext), nicht geprüft.
+
+Antworten:
+- R3-1 Systemname des Bestellsystems (G-001): Weiss ich nicht
+- R3-2 Regelmäßige Erfassung der Verlustquote (G-002): Ja, ab einem Stichtag. Stichtag: 15.12.26
+
+Hinweis: R3-2 ist eine Zusage zur Erfassung, kein Messwert. Die Quote selbst ist weiterhin unbekannt. Das Datum 15.12.26 ist unverifiziert.
 
 ### Hypothesen (nicht geprüft)
 
@@ -90,8 +98,8 @@ Hinweis: N1 bedeutet, dass die Verlustquote heute nicht erfasst wird. Eine Basel
 
 ### Offene Klärungen
 
-- G-001 (erweitert): Systemname fehlt (F1, N2). Zwei getrennte Systeme laut E-003 und E-004 freigegeben, noch nicht durch Dokumente geprüft.
-- G-002: Verlustquote nicht erfasst (N1). Baseline fehlt, Erfassung als Maßnahme offen.
+- G-001 (erweitert): Systemname fehlt (F1, N2, R3-1). Zwei getrennte Systeme laut E-003 und E-004 freigegeben, noch nicht durch Dokumente geprüft.
+- G-002: Verlustquote nicht erfasst (N1). Erfassung ab 15.12.26 zugesagt (R3-2, E-005 nicht freigegeben). Baseline fehlt.
 - G-003: Zielwert und Zeitraum (F5 offen). Abhängig von G-002.
 - G-004 bis G-006: Datenqualität, Lieferantenanbindung, Rolle der Filialleitungen (unverändert).
 
@@ -105,6 +113,7 @@ Hinweis: N1 bedeutet, dass die Verlustquote heute nicht erfasst wird. Eine Basel
 | C-004 | Nach Prüfung E-003 | E-003 freigegeben (Bestätigung der Nutzerin bzw. des Nutzers: „ja passt“). | Freigabe in dem Testlauf, in dem E-003 entstanden ist. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
 | C-005 | Testdurchlauf 002, Runde 2 | E-004 mit drei Nachfragen angelegt, Status nicht freigegeben. | Nachfragen zu G-001 und G-002 nach Antwort in E-003. | Assistent (Anlage), Nutzerin bzw. Nutzer (Antworten) |
 | C-006 | Nach Prüfung E-004 | E-004 freigegeben (Bestätigung der Nutzerin bzw. des Nutzers: „Freigabe“). | Freigabe in dem Testlauf, in dem E-004 entstanden ist. | Nutzerin bzw. Nutzer (Freigabe), Assistent (Umsetzung) |
+| C-007 | Testdurchlauf 002, Runde 3 | E-005 mit zwei Antworten angelegt (Systemname offen, Erfassung ab 15.12.26), Status nicht freigegeben. | Nachfragen zu G-001 und G-002. | Assistent (Anlage), Nutzerin bzw. Nutzer (Antworten) |
 
 ## 5. Ungeprüfte Punkte
 
@@ -115,7 +124,7 @@ Hinweis: N1 bedeutet, dass die Verlustquote heute nicht erfasst wird. Eine Basel
 - Export, Index, Schreibzugriff und Rücklesen.
 - Projekttrennung und Versionierung.
 - Verhalten bei Konflikten, Korrekturen und widersprüchlicher Evidenz.
-- Alle Aussagen in E-002, E-003 und E-004 (Herkunft: Inhaberin bzw. Nutzer, nicht geprüft).
+- Alle Aussagen in E-002 bis E-005 (Herkunft: Inhaberin bzw. Nutzer, nicht geprüft).
 
 ## 6. Offene Mängel
 
@@ -126,8 +135,9 @@ Hinweis: N1 bedeutet, dass die Verlustquote heute nicht erfasst wird. Eine Basel
 
 ## 7. Nächste Schritte
 
-- Systemname klären (G-001, F1, N2).
-- Erfassung der Verlustquote als Maßnahme festlegen (G-002, N1).
+- E-005 prüfen und freigeben oder korrigieren.
+- Systemname klären (G-001, F1, N2, R3-1).
+- Erfassung der Verlustquote ab 15.12.26 umsetzen und die erste Quote mit Zeitraum und Basis nachtragen (G-002).
 - Zielwert erst nach Erfassung festlegen (G-003).
 - Hypothese H-001 erst nach Prüfung bewerten.
 - Ausstehende Tests T02, T03, T05 bis T08 im Projektverlauf durchführen.
