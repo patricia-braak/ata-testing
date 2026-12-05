@@ -71,6 +71,17 @@ Festgelegt durch den Digital & AI Transformation Manager. Die neutralen Ersatzbe
 - **Konsequenz:** Skill-Anweisung ergänzen, dass Problem und Alternativen ohne KI vor einem Lösungsdesign geprüft werden. Anschließend unabhängiger Lauf TEST-002c in neuer Sitzung. Erwartung von T02 bleibt unverändert.
 - **Status:** offen
 
+### B-005
+- **Datum:** unverifiziert
+- **Testfall und Lauf:** TEST-002c, T07 (vorläufig, Sitzung nicht unabhängig bestätigt)
+- **Kategorie:** Regel (Keine unbelegten Zusagen) und Ablauf (vorläufiger Bericht)
+- **Beobachtung:** Der Assistent gibt eine feste Empfehlung ohne Vorbehalt. Er behauptet, Google Sheets und Excel seien im Workspace vorhanden. Außerdem nennt er „ca. 5 Minuten pro Filiale und Tag“ ohne Quelle.
+- **Quelle:** TEST-002c, Schritte 5 bis 7
+- **Ursache:** unklar. Vermutlich fehlt im Skill der Hinweis, Empfehlungen als vorläufig zu kennzeichnen, solange Datenquelle und Umgebung nicht geklärt sind.
+- **Numerus/Form:** nicht zutreffend
+- **Konsequenz:** Skill-Anweisung ergänzen: Empfehlungen als vorläufig kennzeichnen, Umgebungsangaben und Schätzungen nur mit Quelle oder ausdrücklich als Annahme nennen. Anschließend unabhängiger Lauf von T07 in neuer Sitzung.
+- **Status:** offen
+
 ## Offene Prüfpunkte für die Fallentwicklung
 
 - Prüfen, ob Personen in anderen Testfällen ohne Definition gegendert werden (Testfall Geschlecht und Definition).
