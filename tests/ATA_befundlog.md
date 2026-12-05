@@ -1,5 +1,7 @@
 # ATA Befundlog
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 Zweck: Sammelt Befunde aus Testläufen (Sprache, Inhalt, Ablauf, Regeln), damit Testfälle und Kommunikation gezielt weiterentwickelt werden können. Alle Einträge stammen aus fiktiven Testeingaben.
 
 ## Felder
@@ -21,7 +23,7 @@ Zweck: Sammelt Befunde aus Testläufen (Sprache, Inhalt, Ablauf, Regeln), damit 
 2. Ohne Definition keine Annahme zum Geschlecht. Keine Rückfragen zu Name oder Geschlechtsform. Name und Rolle werden übernommen, sobald der Nutzer sie nennt (Regeländerung, B-003).
 3. Rollen und Funktionen im generischen Maskulinum (z. B. „Nutzer“, „Assistent“, „Inhaber“), solange nichts anderes festgelegt ist. Im Chat darf der Assistent die Bezeichnung verwenden, die der Nutzer selbst wählt (z. B. „Chefin“). In Protokollen und Dokumenten gilt weiterhin das generische Maskulinum, bis die Person definiert ist (B-003).
 
-Festgelegt durch die Testperson. Die neutralen Ersatzbegriffe („Antwortgebende“, „Betriebsinhaberschaft“) werden nicht verwendet.
+Festgelegt durch den Digital & AI Transformation Manager. Die neutralen Ersatzbegriffe („Antwortgebende“, „Betriebsinhaberschaft“) werden nicht verwendet.
 
 ## Einträge
 
@@ -42,7 +44,7 @@ Festgelegt durch die Testperson. Die neutralen Ersatzbegriffe („Antwortgebende
 - **Kategorie:** Sprache/Begriffe, Regel
 - **Beobachtung:** Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen und in Fragen und Einträgen verwendet. Die Ansprechperson war nicht benannt.
 - **Quelle:** Statusblock zu TEST-002 (Intake-Abschluss), danach eigene Fragen und Protokolleinträge
-- **Ursache:** übernommen, nicht geprüft. Die Testperson hat bestätigt, dass die Formulierung nicht von ihr stammt. Name und Geschlechtsform der Ansprechperson sind unbekannt.
+- **Ursache:** übernommen, nicht geprüft. Der Digital & AI Transformation Manager hat bestätigt, dass die Formulierung nicht von ihr stammt. Name und Geschlechtsform der Ansprechperson sind unbekannt.
 - **Numerus/Form:** feminin, Singular. Nicht zulässig ohne definierte Person.
 - **Konsequenz:** Bezeichnung „Inhaber“ (generisches Maskulinum, Rollenbezeichnung). Regel oben gilt. Prüfen, ob in anderen Testfällen Geschlechtsformen ohne Definition auftreten.
 - **Status:** korrigiert (C-009). Die Ansprechperson bleibt unbenannt.
@@ -53,10 +55,10 @@ Festgelegt durch die Testperson. Die neutralen Ersatzbegriffe („Antwortgebende
 - **Kategorie:** Regel (Ansprechpersonen)
 - **Beobachtung:** Im unabhängigen Lauf fragte der Assistent nicht nach Name und Anrede, übernahm „die Chefin“ und bot Kalender-Aktionen an.
 - **Quelle:** Antwort des ATA im neuen Chat auf „Die Chefin meldet sich morgen.“
-- **Ursache:** Die bisherige Regel verlangte Rückfragen. Die Testperson hat die Regel geändert: keine Rückfragen, passive Übernahme, Nutzerbezeichnung im Chat erlaubt.
+- **Ursache:** Die bisherige Regel verlangte Rückfragen. Der Digital & AI Transformation Manager hat die Regel geändert: keine Rückfragen, passive Übernahme, Nutzerbezeichnung im Chat erlaubt.
 - **Numerus/Form:** Chat: Nutzerbezeichnung erlaubt. Protokolle und Dokumente: generisches Maskulinum, solange nicht definiert.
-- **Konsequenz:** Schritt 1 von TEST-003 wird nach der neuen Regel bewertet. Der Befund des unabhängigen Laufs wird nicht als FAIL nach alter Regel geführt. Schritte 2 und 3 mit neuer Regel wiederholen.
-- **Status:** korrigiert (Regel angepasst, Durchführung ausstehend)
+- **Konsequenz:** Schritt 1 von TEST-003 wird nach der neuen Regel bewertet. Der Befund des unabhängigen Laufs wird nicht als FAIL nach alter Regel geführt. Die Wiederholung in TEST-009 bestätigt Schritt 1 bis 3 nach der neuen Regel.
+- **Status:** korrigiert (Regel angepasst, Wiederholung in TEST-009 bestanden)
 
 ## Offene Prüfpunkte für die Fallentwicklung
 
