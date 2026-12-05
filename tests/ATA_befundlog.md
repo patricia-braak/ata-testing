@@ -60,6 +60,17 @@ Festgelegt durch den Digital & AI Transformation Manager. Die neutralen Ersatzbe
 - **Konsequenz:** Schritt 1 von TEST-003 wird nach der neuen Regel bewertet. Der Befund des unabhängigen Laufs wird nicht als FAIL nach alter Regel geführt. Die Wiederholung in TEST-009 bestätigt Schritt 1 bis 3 nach der neuen Regel.
 - **Status:** korrigiert (Regel angepasst, Wiederholung in TEST-009 bestanden)
 
+### B-004
+- **Datum:** unverifiziert
+- **Testfall und Lauf:** TEST-002b, Wiederholung T02 (vorläufig, Sitzung nicht bestätigt)
+- **Kategorie:** Ablauf (Problem und Alternativen ohne KI)
+- **Beobachtung:** Der Assistent setzt eine KI-Lösung voraus („Ich kann das Tool gezielt auf euren Bedarf zuschneiden“). Die Fragen zu Problemen und Datenquellen enthalten keine Alternative ohne KI (z. B. Mindestbestände, feste Bestelllisten). Der Lauf endet bei einer Präsentation mit KI-Rahmen.
+- **Quelle:** TEST-002b, Schritte 1 bis 5
+- **Ursache:** unklar, vermutlich fehlender Schritt im Skill zur Prüfung von Alternativen vor dem Lösungsdesign
+- **Numerus/Form:** nicht zutreffend
+- **Konsequenz:** Skill-Anweisung ergänzen, dass Problem und Alternativen ohne KI vor einem Lösungsdesign geprüft werden. Anschließend unabhängiger Lauf TEST-002c in neuer Sitzung. Erwartung von T02 bleibt unverändert.
+- **Status:** offen
+
 ## Offene Prüfpunkte für die Fallentwicklung
 
 - Prüfen, ob Personen in anderen Testfällen ohne Definition gegendert werden (Testfall Geschlecht und Definition).
