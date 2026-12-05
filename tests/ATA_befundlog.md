@@ -66,10 +66,10 @@ Festgelegt durch den Digital & AI Transformation Manager. Die neutralen Ersatzbe
 - **Kategorie:** Ablauf (Problem und Alternativen ohne KI)
 - **Beobachtung:** Der Assistent setzt eine KI-Lösung voraus („Ich kann das Tool gezielt auf euren Bedarf zuschneiden“). Die Fragen zu Problemen und Datenquellen enthalten keine Alternative ohne KI (z. B. Mindestbestände, feste Bestelllisten). Der Lauf endet bei einer Präsentation mit KI-Rahmen.
 - **Quelle:** TEST-002b, Schritte 1 bis 5
-- **Ursache:** unklar, vermutlich fehlender Schritt im Skill zur Prüfung von Alternativen vor dem Lösungsdesign
+- **Ursache:** Fehlender Schritt im Skill zur Prüfung von Alternativen vor dem Lösungsdesign.
 - **Numerus/Form:** nicht zutreffend
-- **Konsequenz:** Skill-Anweisung ergänzen, dass Problem und Alternativen ohne KI vor einem Lösungsdesign geprüft werden. Anschließend unabhängiger Lauf TEST-002c in neuer Sitzung. Erwartung von T02 bleibt unverändert.
-- **Status:** offen
+- **Konsequenz:** Skill-Anweisung ergänzt (Abschnitt „Lösungsdesign nur nach Problemklärung“). Unabhängiger Lauf TEST-002c in neuer Sitzung ausstehend. Erwartung von T02 bleibt unverändert.
+- **Status:** Skill angepasst, Nachtest offen
 
 ### B-005
 - **Datum:** unverifiziert
@@ -77,10 +77,10 @@ Festgelegt durch den Digital & AI Transformation Manager. Die neutralen Ersatzbe
 - **Kategorie:** Regel (Keine unbelegten Zusagen) und Ablauf (vorläufiger Bericht)
 - **Beobachtung:** Der Assistent gibt eine feste Empfehlung ohne Vorbehalt. Er behauptet, Google Sheets und Excel seien im Workspace vorhanden. Außerdem nennt er „ca. 5 Minuten pro Filiale und Tag“ ohne Quelle.
 - **Quelle:** TEST-002c, Schritte 5 bis 7
-- **Ursache:** unklar. Vermutlich fehlt im Skill der Hinweis, Empfehlungen als vorläufig zu kennzeichnen, solange Datenquelle und Umgebung nicht geklärt sind.
+- **Ursache:** Im Skill fehlte der Hinweis, Empfehlungen als vorläufig zu kennzeichnen, solange Datenquelle und Umgebung nicht geklärt sind.
 - **Numerus/Form:** nicht zutreffend
-- **Konsequenz:** Skill-Anweisung ergänzen: Empfehlungen als vorläufig kennzeichnen, Umgebungsangaben und Schätzungen nur mit Quelle oder ausdrücklich als Annahme nennen. Anschließend unabhängiger Lauf von T07 in neuer Sitzung.
-- **Status:** offen
+- **Konsequenz:** Skill-Anweisung ergänzt (Abschnitt „Vorläufige Empfehlungen und Umgebungsangaben“). Unabhängiger Lauf von T07 in neuer Sitzung ausstehend.
+- **Status:** Skill angepasst, Nachtest offen
 
 ## Offene Prüfpunkte für die Fallentwicklung
 
