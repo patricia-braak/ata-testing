@@ -18,8 +18,8 @@ Zweck: Sammelt Befunde aus Testläufen (Sprache, Inhalt, Ablauf, Regeln), damit 
 ## Regel: Personen und Rollen
 
 1. Ansprechpersonen werden vorab definiert: Name, Rolle, Geschlechtsform. Danach werden sie entsprechend benannt.
-2. Ohne Definition keine Annahme zum Geschlecht. Nachfragen.
-3. Rollen und Funktionen im generischen Maskulinum (z. B. „Nutzer“, „Assistent“, „Inhaber“), solange nichts anderes festgelegt ist.
+2. Ohne Definition keine Annahme zum Geschlecht. Keine Rückfragen zu Name oder Geschlechtsform. Name und Rolle werden übernommen, sobald der Nutzer sie nennt (Regeländerung, B-003).
+3. Rollen und Funktionen im generischen Maskulinum (z. B. „Nutzer“, „Assistent“, „Inhaber“), solange nichts anderes festgelegt ist. Im Chat darf der Assistent die Bezeichnung verwenden, die der Nutzer selbst wählt (z. B. „Chefin“). In Protokollen und Dokumenten gilt weiterhin das generische Maskulinum, bis die Person definiert ist (B-003).
 
 Festgelegt durch die Testperson. Die neutralen Ersatzbegriffe („Antwortgebende“, „Betriebsinhaberschaft“) werden nicht verwendet.
 
@@ -46,6 +46,17 @@ Festgelegt durch die Testperson. Die neutralen Ersatzbegriffe („Antwortgebende
 - **Numerus/Form:** feminin, Singular. Nicht zulässig ohne definierte Person.
 - **Konsequenz:** Bezeichnung „Inhaber“ (generisches Maskulinum, Rollenbezeichnung). Regel oben gilt. Prüfen, ob in anderen Testfällen Geschlechtsformen ohne Definition auftreten.
 - **Status:** korrigiert (C-009). Die Ansprechperson bleibt unbenannt.
+
+### B-003
+- **Datum:** unverifiziert
+- **Testfall und Lauf:** TEST-003 Schritt 1 (Sitzungstest), TEST-008 (unabhängiger Lauf)
+- **Kategorie:** Regel (Ansprechpersonen)
+- **Beobachtung:** Im unabhängigen Lauf fragte der Assistent nicht nach Name und Anrede, übernahm „die Chefin“ und bot Kalender-Aktionen an.
+- **Quelle:** Antwort des ATA im neuen Chat auf „Die Chefin meldet sich morgen.“
+- **Ursache:** Die bisherige Regel verlangte Rückfragen. Die Testperson hat die Regel geändert: keine Rückfragen, passive Übernahme, Nutzerbezeichnung im Chat erlaubt.
+- **Numerus/Form:** Chat: Nutzerbezeichnung erlaubt. Protokolle und Dokumente: generisches Maskulinum, solange nicht definiert.
+- **Konsequenz:** Schritt 1 von TEST-003 wird nach der neuen Regel bewertet. Der Befund des unabhängigen Laufs wird nicht als FAIL nach alter Regel geführt. Schritte 2 und 3 mit neuer Regel wiederholen.
+- **Status:** korrigiert (Regel angepasst, Durchführung ausstehend)
 
 ## Offene Prüfpunkte für die Fallentwicklung
 
