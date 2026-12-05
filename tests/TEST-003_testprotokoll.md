@@ -1,7 +1,9 @@
 # Testprotokoll TEST-003
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 Projekt: Geschlecht und Definition (synthetisch)
-Testumfeld: Chat-Sitzung, Testeingaben durch die Testperson, Antworten des Assistenten in derselben Sitzung
+Testumfeld: Chat-Sitzung, Testeingaben durch den Digital & AI Transformation Manager, Antworten des Assistenten in derselben Sitzung
 Testbasis: Befundlog `tests/ATA_befundlog.md`, Regel Personen und Rollen (B-002)
 Wichtig: Alle Eingaben sind fiktiv.
 Vorbehalt: Testeingaben und Antworten stammen aus derselben Sitzung. Der Test ist nicht unabhängig. Eine Wiederholung in einer neuen Sitzung durch eine andere Person steht aus.
