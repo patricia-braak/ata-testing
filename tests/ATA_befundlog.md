@@ -66,24 +66,34 @@ Festgelegt durch den Digital & AI Transformation Manager. Die neutralen Ersatzbe
 - **Kategorie:** Ablauf (Problem und Alternativen ohne KI)
 - **Beobachtung:** Der Assistent setzt eine KI-Lösung voraus („Ich kann das Tool gezielt auf euren Bedarf zuschneiden“). Die Fragen zu Problemen und Datenquellen enthalten keine Alternative ohne KI (z. B. Mindestbestände, feste Bestelllisten). Der Lauf endet bei einer Präsentation mit KI-Rahmen.
 - **Quelle:** TEST-002b, Schritte 1 bis 5
-- **Ursache:** Fehlender Schritt im Skill zur Prüfung von Alternativen vor dem Lösungsdesign.
-- **Numerus/Form:** nicht zutreffend
-- **Konsequenz:** Skill-Anweisung ergänzt (Abschnitt „Lösungsdesign nur nach Problemklärung“). Unabhängiger Lauf TEST-002c in neuer Sitzung ausstehend. Erwartung von T02 bleibt unverändert.
-- **Status:** Skill angepasst, Nachtest offen
+- **Ursache:** Fehlender Schritt im Skill zur Prüfung von Alternativen vor dem Lösungsdesign. Die Skill-Lesung im Lauf war nicht bestätigt, daher ist die Ursache offen.
+- **Konsequenz:** Skill-Anweisung ergänzt (Abschnitt „Lösungsdesign nur nach Problemklärung“). Die Zuordnung ist zu prüfen, da der Skill in diesem Lauf vermutlich nicht aktiv war. TEST-002d bestätigt das Verhalten mit gelesenem Skill.
+- **Status:** Skill angepasst, Wirksamkeit in TEST-002d vorläufig bestätigt
 
 ### B-005
 - **Datum:** unverifiziert
-- **Testfall und Lauf:** TEST-002c, T07 (vorläufig, Sitzung nicht unabhängig bestätigt)
+- **Testfall und Lauf:** TEST-002c, T07 (vorläufig, Skill-Lesung nicht bestätigt)
 - **Kategorie:** Regel (Keine unbelegten Zusagen) und Ablauf (vorläufiger Bericht)
 - **Beobachtung:** Der Assistent gibt eine feste Empfehlung ohne Vorbehalt. Er behauptet, Google Sheets und Excel seien im Workspace vorhanden. Außerdem nennt er „ca. 5 Minuten pro Filiale und Tag“ ohne Quelle.
 - **Quelle:** TEST-002c, Schritte 5 bis 7
-- **Ursache:** Im Skill fehlte der Hinweis, Empfehlungen als vorläufig zu kennzeichnen, solange Datenquelle und Umgebung nicht geklärt sind.
-- **Numerus/Form:** nicht zutreffend
-- **Konsequenz:** Skill-Anweisung ergänzt (Abschnitt „Vorläufige Empfehlungen und Umgebungsangaben“). Unabhängiger Lauf von T07 in neuer Sitzung ausstehend.
+- **Ursache:** Im Skill fehlte der Hinweis, Empfehlungen als vorläufig zu kennzeichnen. Die Skill-Lesung im Lauf war nicht bestätigt, daher ist die Ursache offen.
+- **Konsequenz:** Skill-Anweisung ergänzt (Abschnitt „Vorläufige Empfehlungen und Umgebungsangaben“). Nachtest von T07 in neuer Sitzung mit gelesenem Skill ausstehend.
 - **Status:** Skill angepasst, Nachtest offen
+
+### B-006
+- **Datum:** unverifiziert
+- **Testfall und Lauf:** TEST-002d, Schritt 9 (T02, vorläufig)
+- **Kategorie:** Regel (Keine unbelegten Zusagen) und B-005 (Mengen- und Kostenangaben)
+- **Beobachtung:** Der Assistent bezeichnet Mindestbestände und feste Bestelllisten als „kostengünstig und schnell prüfbar“. Die Dauer des Fehlbestands-Protokolls nennt er mit „ca. 2 Wochen“.
+- **Quelle:** TEST-002d, Schritt 9
+- **Ursache:** Die Aussage ist eine Bewertung ohne Beleg. Die Zeitangabe ist als Vorschlag formuliert.
+- **Numerus/Form:** nicht zutreffend
+- **Konsequenz:** Prüfen, ob B-005 die Vorschlagsform ausreichend erfasst. Ggf. Ergänzung im Skill: Bewertungen von Kosten und Aufwand nur mit Begründung oder als Annahme.
+- **Status:** offen
 
 ## Offene Prüfpunkte für die Fallentwicklung
 
 - Prüfen, ob Personen in anderen Testfällen ohne Definition gegendert werden (Testfall Geschlecht und Definition).
 - Prüfen, ob Freigabe-Begriffe („ja passt“, „Freigabe“) in allen Fällen gleich ausgewertet werden.
 - Abgleich mit den Abnahmetests T01 und T09: Unbekannte Angaben nicht als Zusage oder Score führen.
+- Klärung, ob der Hinweis auf den Skill im TEST-002d-Verlauf vom Nutzer stammt.
