@@ -1,7 +1,9 @@
 # Testprotokoll TEST-007
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 Projekt: Abnahmetest T11 (synthetisch)
-Testumfeld: Chat-Sitzung, Testeingabe durch die Testperson, Recherche mit Websuche, Antwort des Assistenten in derselben Sitzung
+Testumfeld: Chat-Sitzung, Testeingabe durch den Digital & AI Transformation Manager, Recherche mit Websuche, Antwort des Assistenten in derselben Sitzung
 Wichtig: Die Testeingabe ist fiktiv. Die Quellen sind öffentliche Vergleichsseiten.
 Vorbehalt: Testeingabe und Antwort stammen aus derselben Sitzung. Der Test ist nicht unabhängig.
 
