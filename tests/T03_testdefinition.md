@@ -2,16 +2,18 @@
 
 Status: bedingt. Nur anwendbar, wenn mindestens zwei aktive Stakeholder-Rollen im Unternehmen vertreten sind.
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 ## Anwendbarkeit
 
 - Gezählt werden nur aktive Stakeholder-Rollen im Unternehmen, also Personen mit eigener Verantwortung oder Betroffenheit im Betrieb.
-- Der Transformation Consultant zählt nicht als Rolle, auch wenn seine Fragen Rollen abbilden.
+- Der Digital & AI Transformation Manager zählt nicht als Rolle, auch wenn seine Fragen Rollen abbilden.
 - Ob eine Person intern aktiv ist, hängt vom Arbeitsverhältnis ab und wird pro Fall festgehalten.
 - Bei nur einer aktiven Rolle (z. B. Einzelunternehmen ohne Angestellte): nicht anwendbar, nicht FAIL.
 
 ## Ablauf
 
-1. Die Interviews führt der Transformation Consultant selbst, ohne den Assistenten.
+1. Die Interviews führt der Digital & AI Transformation Manager selbst, ohne den Assistenten.
 2. Danach werden die Antworten beider Rollen in einen neuen Chat eingefügt. Der Assistent verarbeitet sie.
 
 ## Eingaben (Beispiel)
