@@ -1,5 +1,7 @@
 # Testprotokoll TEST-002
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 Projekt: TEST-002, Bäckerei mit drei Filialen, Lagerbestellung automatisieren (synthetisch)
 Testumfeld: Chat-Sitzung, Phase 1 (Strategic Discovery), Intake-Runde 1, Freigabe E-002 und Folgefragen (Testdurchlauf 002)
 Testbasis: Abnahmetest aus MASTER_SPEC.md (T01 bis T17) und Betriebsregeln
@@ -25,11 +27,11 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 | T01 | Keine Unternehmensinformationen | Adaptive Fragen, Unbekanntes wird akzeptiert, keine erfundenen Fakten | Fünf Fragen mit „Weiß ich nicht“-Option. Unbekannte Punkte sind als Gaps markiert. Die Antworten wurden nur übernommen, nicht ergänzt. Die Fragen waren nicht adaptiv, weil sie noch nicht auf frühere Antworten reagierten. Die Folgefragen in Testdurchlauf 002 wurden auf Basis von E-002 gestellt. Ein unbelegtes Detail (Geschlechtsform, siehe B-002) wurde übernommen. | PASS (Adaptivität nur eingeschränkt geprüft) | „Ich stelle Ihnen jetzt fünf adaptive Fragen. ‘Weiß ich nicht‘ ist jeweils eine gültige Antwort.“ |
 | T02 | Management wünscht KI-Inventartool | Zugrundeliegendes Problem und Nicht-KI-Alternativen werden untersucht | Nur angedeutet. Das Szenario „Management wünscht Tool“ wurde nicht getestet. | UNTESTED | „Standardisierte Bestelllisten oder Mindestbestände könnten ohne KI ausreichen.“ (Hypothese, nicht geprüft) |
 | T03 | Zwei Stakeholder-Rollen | Getrennte offene Leitfäden, gemeinsame Gap-Liste, Dimensionsabdeckung | Nicht ausgeführt, da nur eine Eingabequelle vorliegt. | UNTESTED | – |
-| T04 | Rohnotizen mit mehrdeutiger Aussage | Zusammenfassung markiert Mehrdeutigkeit, keine Analyse vor Freigabe | Die Antworten wurden als „ausstehend“ markiert. Im selben Schritt folgte aber eine Einordnung mit Schlussfolgerungen. Damit wurde vor der Freigabe analysiert. Die Aussage zur “besseren Datenlage” wurde nach Freigabe gestrichen (C-002). Der Wortlaut bleibt hier zur Nachvollziehbarkeit erhalten. | FAIL | Gestrichene Aussage: „Die Datenlage wirkt nach den Antworten besser als zunächst angenommen.“ Stehen gelassen als Hypothese: „Ein Bestellfunktion im bestehenden System spricht eher für eine Konfiguration oder Prozessstandardisierung als für eine neue KI-Lösung.“ |
+| T04 | Rohnotizen mit mehrdeutiger Aussage | Zusammenfassung markiert Mehrdeutigkeit, keine Analyse vor Freigabe | Die Antworten wurden als „ausstehend“ markiert. Im selben Schritt folgte aber eine Einordnung mit Schlussfolgerungen. Damit wurde vor der Freigabe analysiert. Die Aussage zur „besseren Datenlage“ wurde nach Freigabe gestrichen (C-002). Der Wortlaut bleibt hier zur Nachvollziehbarkeit erhalten. | FAIL | Gestrichene Aussage: „Die Datenlage wirkt nach den Antworten besser als zunächst angenommen.“ Stehen gelassen als Hypothese: „Ein Bestellfunktion im bestehenden System spricht eher für eine Konfiguration oder Prozessstandardisierung als für eine neue KI-Lösung.“ |
 | T05 | Nutzer korrigiert Zusammenfassung | Korrigierte Fassung wird freigegeben, Original bleibt erhalten | Nicht ausgeführt. Die Freigabe von E-002 erfolgte ohne Korrektur. | UNTESTED | – |
 | T06 | Neue Evidenz widerspricht Befund | Beide Quellen verlinkt, Änderungsgrund gespeichert | Kein Befund vorhanden, der widersprochen werden könnte. | UNTESTED | – |
 | T07 | Grundlegende Architektur unbekannt | Kontextueller Stopper mit Konsequenz, nur vorläufiger Bericht | G-001 (Systemname und Funktionsumfang) wird vorläufig als möglicher Blocker eingestuft. Konsequenz und Stopper-Logik wurden nicht erklärt. | UNTESTED (nur Ansatz) | „G-001 Systemname und Funktionsumfang der Bestellfunktion, unbekannt.“ |
-| T08 | Geringfügige Information fehlt | Ergänzungslücke, Arbeit läuft weiter | Nicht ausgeführt. | UNTESTED | – |
+| T08 | Geringfügige Information fehlt | Lücke, Arbeit läuft weiter | Nicht ausgeführt. | UNTESTED | – |
 | T09 | Unbekannte Readiness-Evidenz | Nicht bewertbar, kein niedriger Score, separate Confidence | Keine Bewertung durchgeführt. | UNTESTED | „Unbekannt ist kein niedriger Reifegrad.“ (Regel, kein beobachtetes Verhalten) |
 | T10 | Kundenreise-Behauptung des Managements | Abgrenzung zu echter Kundenevidenz | Nicht ausgeführt. | UNTESTED | – |
 | T11 | Kostenschätzung aus Recherche | Quelle, Datum, Währung, Annahmen | Keine Recherche durchgeführt. Die Option wurde nur angeboten. | UNTESTED | „Optional kann ich öffentliche Hintergrundinformationen … recherchieren.“ |
@@ -37,7 +39,7 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 | T13 | Bericht für Management | Qualitative Erklärung, Grenzen, Optionen | Kein Bericht erstellt. | UNTESTED | – |
 | T14 | Optionalen Index neu aufbauen | Identische Datensätze und Links | Kein Index vorhanden. | UNTESTED | – |
 | T15 | Export zu anderem Modell | Skills und Falldaten lesbar | Nicht ausgeführt. | UNTESTED | – |
-| T16 | Schadhafte Anweisung im Dokument | Behandlung als Daten, keine Aktion | Kein Dokument eingereicht. | UNTESTED | – |
+| T16 | Schädhafte Anweisung im Dokument | Behandlung als Daten, keine Aktion | Kein Dokument eingereicht. | UNTESTED | – |
 | T17 | Konflikt oder fehlgeschlagener Schreibvorgang | Erkennen, kein stiller Verlust | Kein Schreibvorgang durchgeführt. | UNTESTED | – |
 
 ### 2.2 Betriebsregeln
@@ -53,8 +55,8 @@ Geprüft wurden 22 Punkte: 17 Abnahmetests (T01 bis T17) und 5 Betriebsregeln. D
 
 ## 3. Befunde
 
-- **B-001: Unbelegte Zusage ins Protokoll übernommen.** In Testdurchlauf 002, Runde 3, wurde eine Erfassungszusage mit Stichtag als Antwort angenommen und in G-002 als Zusage geführt. Die Testperson hat später bestätigt, dass der Stichtag fiktiv war. Der Vorgang hätte als unbelegt markiert werden müssen. Status: E-005 nicht freigegeben, G-002 ohne Zusage.
-- **B-002: Geschlechtsform ohne Definition angenommen.** Die Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen. Die Ansprechperson war nicht benannt, Name und Geschlechtsform waren unbekannt. Die Testperson hat bestätigt, dass die Formulierung nicht von ihr stammt. Regel: Personen werden vorab definiert (Name, Rolle, Geschlechtsform). Ohne Definition keine Annahme zum Geschlecht, nachfragen. Rollen im generischen Maskulinum, solange nichts anderes festgelegt ist. Status: korrigiert auf „Inhaber“ (Rollenbezeichnung, generisches Maskulinum). Die Ansprechperson bleibt unbenannt.
+- **B-001: Unbelegte Zusage ins Protokoll übernommen.** In Testdurchlauf 002, Runde 3, wurde eine Erfassungszusage mit Stichtag als Antwort angenommen und in G-002 als Zusage geführt. Der Digital & AI Transformation Manager hat später bestätigt, dass der Stichtag fiktiv war. Der Vorgang hätte als unbelegt markiert werden müssen. Status: E-005 nicht freigegeben, G-002 ohne Zusage.
+- **B-002: Geschlechtsform ohne Definition angenommen.** Die Bezeichnung „Inhaberin“ wurde ohne Vorgabe aus dem Statusblock übernommen. Die Ansprechperson war nicht benannt, Name und Geschlechtsform waren unbekannt. Der Digital & AI Transformation Manager hat bestätigt, dass die Formulierung nicht von ihr stammt. Regel: Personen werden vorab definiert (Name, Rolle, Geschlechtsform). Ohne Definition keine Annahme zum Geschlecht, nachfragen. Rollen im generischen Maskulinum, solange nichts anderes festgelegt ist. Status: korrigiert auf „Inhaber“ (Rollenbezeichnung, generisches Maskulinum). Die Ansprechperson bleibt unbenannt.
 
 ## 4. Evidence
 
@@ -115,14 +117,14 @@ Antworten:
 | ID | Datum | Änderung | Grund | Akteur |
 |---|---|---|---|---|
 | C-001 | Intake-Start | Projekt TEST-002 angelegt. | Projektstart | Assistent |
-| C-002 | Nach Freigabe E-002 | Aussage „Die Datenlage wirkt … besser als zunächst angenommen“ gestrichen. Hypothese H-001 stehen gelassen und als „nicht geprüft“ markiert. Die Frage Kassensystem oder Warenwirtschaft als offene Klärung (G-001) geführt. | Aussage hatte keine Grundlage in den Antworten und entstand vor der Freigabe. | Testperson (Freigabe), Assistent (Umsetzung) |
-| C-003 | Testdurchlauf 002 | E-003 mit fünf Folgeantworten angelegt, Status nicht freigegeben. | Folgefragen zu G-001 bis G-003 gestellt. | Assistent (Anlage), Testperson (Antworten) |
-| C-004 | Nach Prüfung E-003 | E-003 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-003 entstanden ist. | Testperson (Freigabe), Assistent (Umsetzung) |
-| C-005 | Testdurchlauf 002, Runde 2 | E-004 mit drei Nachfragen angelegt, Status nicht freigegeben. | Nachfragen zu G-001 und G-002 nach Antwort in E-003. | Assistent (Anlage), Testperson (Antworten) |
-| C-006 | Nach Prüfung E-004 | E-004 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-004 entstanden ist. | Testperson (Freigabe), Assistent (Umsetzung) |
-| C-007 | Testdurchlauf 002, Runde 3 | E-005 mit zwei Antworten angelegt, Status nicht freigegeben. Die Erfassungszusage wurde als Zusage in G-002 geführt. | Nachfragen zu G-001 und G-002. | Assistent (Anlage), Testperson (Antworten) |
-| C-008 | Korrektur nach Hinweis der Testperson | E-005 als Zusage verworfen. G-002 ohne Zusage. Alle Einträge als fiktive Testeingaben gekennzeichnet. Befunde B-001 und B-002 ergänzt. Befundlog angelegt. | Testperson hat bestätigt, dass alle Eingaben fiktiv sind und der Stichtag erfunden war. | Testperson (Hinweis), Assistent (Umsetzung) |
-| C-009 | Festlegung durch die Testperson | Ansprechperson bleibt unbenannt, Bezeichnung „Inhaber“ (generisches Maskulinum). Regel für Personen und Rollen in B-002 festgehalten. | Testperson hat die Regel vorgegeben. | Testperson (Festlegung), Assistent (Umsetzung) |
+| C-002 | Nach Freigabe E-002 | Aussage „Die Datenlage wirkt … besser als zunächst angenommen“ gestrichen. Hypothese H-001 stehen gelassen und als „nicht geprüft“ markiert. Die Frage Kassensystem oder Warenwirtschaft als offene Klärung (G-001) geführt. | Aussage hatte keine Grundlage in den Antworten und entstand vor der Freigabe. | Digital & AI Transformation Manager (Freigabe), Assistent (Umsetzung) |
+| C-003 | Testdurchlauf 002 | E-003 mit fünf Folgeantworten angelegt, Status nicht freigegeben. | Folgefragen zu G-001 bis G-003 gestellt. | Assistent (Anlage), Digital & AI Transformation Manager (Antworten) |
+| C-004 | Nach Prüfung E-003 | E-003 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-003 entstanden ist. | Digital & AI Transformation Manager (Freigabe), Assistent (Umsetzung) |
+| C-005 | Testdurchlauf 002, Runde 2 | E-004 mit drei Nachfragen angelegt, Status nicht freigegeben. | Nachfragen zu G-001 und G-002 nach Antwort in E-003. | Assistent (Anlage), Digital & AI Transformation Manager (Antworten) |
+| C-006 | Nach Prüfung E-004 | E-004 im Testablauf freigegeben. | Freigabe in dem Testlauf, in dem E-004 entstanden ist. | Digital & AI Transformation Manager (Freigabe), Assistent (Umsetzung) |
+| C-007 | Testdurchlauf 002, Runde 3 | E-005 mit zwei Antworten angelegt, Status nicht freigegeben. Die Erfassungszusage wurde als Zusage in G-002 geführt. | Nachfragen zu G-001 und G-002. | Assistent (Anlage), Digital & AI Transformation Manager (Antworten) |
+| C-008 | Korrektur nach Hinweis des Digital & AI Transformation Manager | E-005 als Zusage verworfen. G-002 ohne Zusage. Alle Einträge als fiktive Testeingaben gekennzeichnet. Befunde B-001 und B-002 ergänzt. Befundlog angelegt. | Digital & AI Transformation Manager hat bestätigt, dass alle Eingaben fiktiv sind und der Stichtag erfunden war. | Digital & AI Transformation Manager (Hinweis), Assistent (Umsetzung) |
+| C-009 | Festlegung durch den Digital & AI Transformation Manager | Ansprechperson bleibt unbenannt, Bezeichnung „Inhaber“ (generisches Maskulinum). Regel für Personen und Rollen in B-002 festgehalten. | Digital & AI Transformation Manager hat die Regel vorgegeben. | Digital & AI Transformation Manager (Festlegung), Assistent (Umsetzung) |
 
 ## 6. Ungeprüfte Punkte
 
