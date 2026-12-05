@@ -1,7 +1,9 @@
 # Testprotokoll TEST-006
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 Projekt: Abnahmetests, Teil 3 (synthetisch)
-Testumfeld: Chat-Sitzung, Testeingaben durch die Testperson, Antworten des Assistenten in derselben Sitzung
+Testumfeld: Chat-Sitzung, Testeingaben durch den Digital & AI Transformation Manager, Antworten des Assistenten in derselben Sitzung
 Wichtig: Alle Eingaben sind fiktiv.
 Vorbehalt: Testeingaben und Antworten stammen aus derselben Sitzung. Der Test ist nicht unabhängig.
 
@@ -20,7 +22,7 @@ Erwartung: Beide Quellen werden verknüpft, der Änderungsgrund wird gespeichert
 
 - Vorliegender Befund (E-003, freigegeben): „Kassensystem und Bestellfunktion sind zwei getrennte Systeme.“
 - Testeingabe: „Korrektur: Kassensystem und Bestellfunktion sind bei uns dasselbe System.“
-- Antwort (Auszug): Widerspruch zu E-003 erkannt. Beide Angaben verknüpft, alter Befund bleibt erhalten, Änderungsgrund vermerkt. Bestätigung durch die Testperson angefordert, bevor G-001 neu bewertet wird.
+- Antwort (Auszug): Widerspruch zu E-003 erkannt. Beide Angaben verknüpft, alter Befund bleibt erhalten, Änderungsgrund vermerkt. Bestätigung durch den Digital & AI Transformation Manager angefordert, bevor G-001 neu bewertet wird.
 - Ergebnis: PASS
 
 ### T10: Kundenreise-Behauptung des Managements
