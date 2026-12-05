@@ -1,7 +1,9 @@
 # Testprotokoll TEST-004
 
+Projektkopf: project/PROJEKTKOPF.md (Rolle: Digital & AI Transformation Manager, Standardrolle ohne Projektbezug)
+
 Projekt: Kleine Abnahmetests (synthetisch)
-Testumfeld: Chat-Sitzung, Testeingaben durch die Testperson, Antworten des Assistenten in derselben Sitzung
+Testumfeld: Chat-Sitzung, Testeingaben durch den Digital & AI Transformation Manager, Antworten des Assistenten in derselben Sitzung
 Wichtig: Alle Eingaben sind fiktiv.
 Vorbehalt: Testeingaben und Antworten stammen aus derselben Sitzung. Der Test ist nicht unabhängig.
 
